@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meat name="viewport"
+        content="width=device-width'initial-scale=1.0">
+
+        <title>Dopelane Collections</title>
+
+        <style>
+
+            *{
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+                font-family:Arial;
+            }
+
+            body{
+                background:#f5f5f5;
+            }
+
+            .navbar{
+                background:black;
+                color:white;
+                display:flex;
+                justify-content:space-between;
+                align-items:center;
+                padding:20px 40px;
+            }
+
+            .logo{
+                font-size:28px;
+                font-weight:bold;
+            }
+
+            .nav-links a{
+                color:white;
+                text-decoration:none;
+                margin-left:20px;
+            }
+
+            .nav-links a:hover{
+                color:orange;
+            }
+
+            .hero{
+                height:40vh;
+                background:url('banner.jpeg');
+                background-size:cover;
+                background-position:center;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                color:white;
+            }
+
+            .hero h1{
+                font-size:55px;
+                background:rgba(0,0,0,0.5);
+                padding:15px 25px;
+                border-radius:10px;
+            }
+
+            /* COLLECTIONS */
+
+            .title{
+                text-align:center;
+                margin-top:50px;
+                font-size:40px;
+            }
+
+            .collections{
+                display:grid;
+
+                grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+                gap:30px;
+                padding:50px;
+            }
+
+            .collection-card{
+                background:white;
+                border-radius:15px;
+                overflow:hidden;
+                transition:0.3s;
+                box-shadow:0 5px 10px rgba(0,0,0,0.1);
+            }
+
+            .collection-card:hover{
+                transform:translateY(-8px);
+            }
+
+            .collection-card img{
+                width:100%;
+                height:320px;
+                object-fit:cover;
+            }
+
+            .collection-content{
+                padding:20px;
+                text-align:center;
+            }
+
+            .collection-content h2{
+                margin-bottom:10px;
+            }
+
+            .collection-content p{
+                color:gray;
+                margin-bottom:20px;
+            }
+
+            .shop-btn{
+                padding:12px 25px;
+                background:black;
+                color:white;
+                text-decoration:none;
+                border-radius:8px;
+                display:inline-block;
+            }
+
+            .shop-btn:hover{
+                background:orange;
+            }
+
+            /* FOOTER */
+
+            footer{
+                background:black;
+                color:white;
+                text-align:center;
+                padding:25px;
+                margin-top:40px;
+            }
+
+            /* MOBILE */
+
+            @media(max-width:768px){
+
+                .navbar{
+                    flex-direction:column;
+                }
+
+                .nav-links{
+                    margin-top:15px;
+                }
+
+                .hero h1{
+                    font-size:35px;
+                }
+            }
+
+        </style>
+        </head>
+
+        <body>
+
+            <!-- NAVBAR -->
+
+            <div class="navbar">
+
+                <div class="logo">
+                    Dopelane
+                </div>
+
+                <div class="nav-links">
+
+                    <a href="index.html">Home</a>
+                    <a herf="shop.html">Shop</a>
+                    <a herf="collection.html">Collections</a>
+                    <a href="contact.html">Contact</a>
+
+                </div>
+
+            </div>
+
+            <!-- HERO -->
+
+            <div class="hero">
+
+                <h1>Our Collections</h1>
+
+            </div>
+
+            <!-- TITLE-->
+
+            <h1 class="title">Featured Collections</h1>
+
+            <!-- COLLECTION -->
+
+            <div class="collections">
+
+                <!-- MEN -->
+
+                <div class="collection-content">
+
+                    <h2>Men's Fashions</h2>
+
+                    <p>
+                        Oversised tees, hoodies,shirts and baggy fits.
+                    </p>
+
+                    <a herf="shop.html" class="shop-btn">
+                        Shop Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- WOMEN -->
+
+            <div class="collection-card">
+
+                <img src="women.jpeg">
+
+                <div class="collection-content">
+
+                    <h2>Women's Fashions</h2>
+
+                    <p>
+                        trendy oversized fashion for women.
+                    </p>
+
+                    <a herf="shop.html" class="shop-btn">
+                        Shop Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- HOODI -->
+
+            <div class="collection-card">
+
+                <img src="hoodie.jpge">
+
+                <div cass="collection-content">
+
+                    <h2>Hoodie Collection</h2>
+
+                    <p>
+                        Premium hoodies with street culture vibe.
+                    </p>
+
+                    <a href="shop.html" class="shop-btn">
+                        Shop Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- FOOTER -->
+
+            <footer>
+
+                © 2026 Dopelane Thrift Culture
+
+            </footer>
+
+        </body>
+
+</html>
